@@ -151,12 +151,12 @@ supermart-grocery-sales-eda/
 
 ## 11. Conclusion
 
-This project demonstrates the use of Microsoft Power BI for Exploratory Data Analysis. It helps understand sales performance, product trends, profitability, discounts and geographic performance through data visualization and business insights.
+This project demonstrates the use of Google colab for Exploratory Data Analysis. It helps understand sales performance, product trends, profitability, discounts and geographic performance through data visualization and business insights.
 
 ---
 
 **Project Category:** Data Analytics
 
-**Tool Used:** Microsoft Power BI
+**Tool Used:** Google colab
 
 **Author:** Suryachandra Jindam
